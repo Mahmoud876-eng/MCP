@@ -1,0 +1,17 @@
+[project]
+name = "insurance-mcp-fastmcp-prefab"
+version = "0.1.0"
+description = "FastMCP 3.2 starter for insurance recommendations with carousel UI payloads and human approval flow"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastmcp==3.2.*",
+  "pydantic>=2.7",
+  "sqlalchemy>=2.0",
+  "uvicorn>=0.30",
+  "python-dotenv>=1.0"
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
